@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RON KEARA KIDS LEARNING - រៀនភាសាខ្មែរ ភាសាអង់គ្លេស និងគណិតវិទ្យា ថ្នាក់ទី១ ដល់ទី៦">
+  <title>RON KEARA KIDS LEARNING</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#"><span class="brand-mark">RK</span><span>RON KEARA <small>KIDS LEARNING</small></span></a>
+    <nav><a href="#learn">មេរៀន</a><a href="#practice">លំហាត់</a><a href="#quiz">ប្រឡង</a><a href="#progress">ពិន្ទុ</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">LEARN • PRACTICE • GROW</span>
+        <h1>រៀនថ្ងៃនេះ<br><em>ពូកែថ្ងៃស្អែក!</em></h1>
+        <p>វេទិកាសិក្សាសម្រាប់សិស្សថ្នាក់ទី១ ដល់ថ្នាក់ទី៦។ ជ្រើសរើសថ្នាក់ មុខវិជ្ជា ហើយចាប់ផ្ដើមរៀនតាមល្បឿនរបស់អ្នក។</p>
+        <a class="primary-link" href="#learn">ចាប់ផ្ដើមរៀន <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="sun"></div><div class="book">📚</div><div class="pencil">✏️</div><div class="star star-one">✦</div><div class="star star-two">✧</div></div>
+    </section>
+
+    <section class="section" id="learn">
+      <div class="section-heading"><div><span class="eyebrow">YOUR CLASSROOM</span><h2>ជ្រើសរើសថ្នាក់ និងមុខវិជ្ជា</h2></div><p>មេរៀនគំរូសម្រាប់ហាត់រៀន</p></div>
+      <div class="selector-panel">
+        <label for="gradeSelect">ថ្នាក់សិក្សា</label>
+        <select id="gradeSelect">
+          <option value="1">ថ្នាក់ទី១</option><option value="2">ថ្នាក់ទី២</option><option value="3">ថ្នាក់ទី៣</option>
+          <option value="4">ថ្នាក់ទី៤</option><option value="5">ថ្នាក់ទី៥</option><option value="6">ថ្នាក់ទី៦</option>
+        </select>
+        <div class="subject-tabs" role="group" aria-label="ជ្រើសរើសមុខវិជ្ជា">
+          <button class="subject-tab active" data-subject="khmer">ក ខ គ <span>ភាសាខ្មែរ</span></button>
+          <button class="subject-tab" data-subject="english">ABC <span>English</span></button>
+          <button class="subject-tab" data-subject="math">＋ ÷ <span>គណិតវិទ្យា</span></button>
+        </div>
+      </div>
+      <article class="lesson-card" id="lessonCard" aria-live="polite"></article>
+    </section>
+
+    <section class="section practice-section" id="practice">
+      <div class="section-heading"><div><span class="eyebrow">PRACTICE TIME</span><h2>ម៉ោងអនុវត្ត</h2></div><p>សាកល្បងចម្លើយដោយខ្លួនឯង</p></div>
+      <div class="practice-grid">
+        <article class="tool-card">
+          <div class="tool-icon">🧮</div><h3>លំហាត់គណិតវិទ្យា</h3>
+          <p id="mathLevel">សំណួរសមស្របតាមថ្នាក់ដែលបានជ្រើសរើស</p>
+          <div class="math-question" id="mathQuestion">១ + ២ = ?</div>
+          <label for="mathAnswer">ចម្លើយរបស់អ្នក</label>
+          <input id="mathAnswer" type="number" inputmode="numeric" placeholder="បញ្ចូលចម្លើយ">
+          <div class="button-row"><button class="btn" id="checkMathBtn">ពិនិត្យចម្លើយ</button><button class="btn btn-light" id="newMathBtn">សំណួរថ្មី</button></div>
+          <p class="feedback" id="mathFeedback" aria-live="polite"></p>
+        </article>
+        <article class="tool-card">
+          <div class="tool-icon">✍️</div><h3>លំហាត់សរសេរ</h3>
+          <p>អានប្រធានបទ រួចសរសេរចម្លើយរបស់អ្នក។</p>
+          <label for="writingType">ប្រភេទលំហាត់</label>
+          <select id="writingType"><option value="copy">ចម្លងពាក្យ/ប្រយោគ</option><option value="sentence">តែងប្រយោគ</option><option value="paragraph">សរសេរអត្ថបទខ្លី</option><option value="english">English writing</option></select>
+          <div class="writing-prompt" id="writingPrompt"></div>
+          <label for="writingAnswer">សំណេររបស់អ្នក</label>
+          <textarea id="writingAnswer" rows="5" placeholder="សរសេរនៅទីនេះ..."></textarea>
+          <button class="btn" id="checkWritingBtn">ពិនិត្យសំណេរ</button>
+          <p class="feedback" id="writingFeedback" aria-live="polite"></p>
+          <small class="muted">ការវាយតម្លៃសំណេរនេះពិនិត្យតែការបំពេញប៉ុណ្ណោះ។ គ្រូ ឬអាណាព្យាបាលគួរជួយពិនិត្យអក្ខរាវិរុទ្ធ និងអត្ថន័យ។</small>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="quiz">
+      <div class="section-heading"><div><span class="eyebrow">CHECK YOUR KNOWLEDGE</span><h2>សំណួរប្រឡង</h2></div><p>ឆ្លើយសំណួរ និងទទួលពិន្ទុ</p></div>
+      <article class="quiz-card">
+        <div class="quiz-top"><span id="quizSubject">ភាសាខ្មែរ</span><span id="quizCounter">សំណួរ ១ / ៥</span></div>
+        <div class="progress-track"><div id="quizProgress"></div></div>
+        <h3 id="quizQuestion">សំណួរនឹងបង្ហាញនៅទីនេះ</h3>
+        <div id="quizOptions" class="quiz-options"></div>
+        <p id="quizFeedback" class="feedback" aria-live="polite"></p>
+        <div class="quiz-actions"><button class="btn" id="nextQuizBtn" disabled>សំណួរបន្ទាប់ →</button><button class="btn btn-light" id="restartQuizBtn">ចាប់ផ្ដើមឡើងវិញ</button></div>
+        <div id="quizResult" class="quiz-result" hidden></div>
+      </article>
+    </section>
+
+    <section class="section progress-section" id="progress">
+      <div class="section-heading"><div><span class="eyebrow">YOUR PROGRESS</span><h2>វឌ្ឍនភាពសិក្សា</h2></div><p>រក្សាទុកនៅក្នុង Browser នេះ</p></div>
+      <div class="stats-grid"><div class="stat-card"><strong id="bestScore">០</strong><span>ពិន្ទុល្អបំផុត</span></div><div class="stat-card"><strong id="completedQuizzes">០</strong><span>ចំនួនប្រឡងបានបញ្ចប់</span></div><div class="stat-card"><strong id="answeredMath">០</strong><span>លំហាត់គណិតបានឆ្លើយ</span></div></div>
+      <button class="text-button" id="resetProgressBtn">លុបទិន្នន័យពិន្ទុក្នុងឧបករណ៍នេះ</button>
+    </section>
+  </main>
+
+  <footer><div class="footer-brand">RON KEARA <span>KIDS LEARNING</span></div><p>រៀនដោយក្ដីរីករាយ និងអនុវត្តជារៀងរាល់ថ្ងៃ។</p><small>មេរៀននៅក្នុងកំណែនេះជាសម្ភារៈគំរូសម្រាប់ហាត់រៀន មិនមែនជាការចម្លងសៀវភៅផ្លូវការរបស់ក្រសួងទាំងស្រុងទេ។</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
